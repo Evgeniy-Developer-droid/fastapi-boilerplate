@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ title }}</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+            color: #1a1a1a;
+            background: #fafafa;
+        }
+        h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+        p  { color: #555; }
+        ul { list-style: none; padding: 0; display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
+        li a {
+            display: inline-block;
+            padding: 0.6rem 1.2rem;
+            border: 1px solid #0066cc;
+            border-radius: 6px;
+            color: #0066cc;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.15s;
+        }
+        li a:hover { background: #0066cc; color: #fff; }
+    </style>
+</head>
+<body>
+    <h1>{{ title }}</h1>
+    <p>A production-ready FastAPI boilerplate.</p>
+    <ul>
+        <li><a href="/docs">Swagger UI</a></li>
+        <li><a href="/redoc">ReDoc</a></li>
+        <li><a href="/admin">Admin Panel</a></li>
+    </ul>
+</body>
+</html>
